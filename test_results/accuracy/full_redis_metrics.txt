@@ -1,0 +1,15 @@
+# HELP anomalies_detected_total Number of detected anomalies (z-score > 2)
+# TYPE anomalies_detected_total gauge
+anomalies_detected_total 89
+# HELP anomalies_false_negative_total Number of false negative anomalies
+# TYPE anomalies_false_negative_total gauge
+anomalies_false_negative_total 2
+# HELP anomalies_false_positive_total Number of false positive anomalies
+# TYPE anomalies_false_positive_total gauge
+anomalies_false_positive_total 29
+# HELP anomalies_real_total Number of real anomalies
+# TYPE anomalies_real_total gauge
+anomalies_real_total 62
+# HELP anomalies_request_total Number of all request for check anomalies
+# TYPE anomalies_request_total gauge
+anomalies_request_total 2400

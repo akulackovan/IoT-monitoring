@@ -1,0 +1,14 @@
+namespaceOverride: "monitoring"
+architecture: standalone
+
+auth:
+  enabled: true
+  existingSecret: "redis-auth"
+  existingSecretPasswordKey: "redis-password"
+
+master:
+  persistence:
+    enabled: false
+  configuration: |-
+    maxmemory 256mb
+    maxmemory-policy allkeys-lru

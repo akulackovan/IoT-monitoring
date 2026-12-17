@@ -1,0 +1,22 @@
+# HELP anomalies_detected_total Number of detected anomalies (z-score > 2)
+# TYPE anomalies_detected_total gauge
+anomalies_detected_total 9200
+# HELP anomalies_false_negative_total Number of false negative anomalies
+# TYPE anomalies_false_negative_total gauge
+anomalies_false_negative_total 194
+# HELP anomalies_false_positive_total Number of false positive anomalies
+# TYPE anomalies_false_positive_total gauge
+anomalies_false_positive_total 3283
+# HELP anomalies_real_total Number of real anomalies
+# TYPE anomalies_real_total gauge
+anomalies_real_total 6111
+# HELP anomalies_request_total Number of all request for check anomalies
+# TYPE anomalies_request_total gauge
+anomalies_request_total 240870
+# HELP http_requests_total Total number of HTTP requests
+# TYPE http_requests_total counter
+http_requests_total{endpoint="GET /analyze/{id}",method="GET",status="200"} 281253
+http_requests_total{endpoint="GET /metrics",method="GET",status="200"} 527
+http_requests_total{endpoint="POST /mode/{mode}",method="POST",status="200"} 1
+http_requests_total{endpoint="POST /reset",method="POST",status="200"} 1
+http_requests_total{endpoint="POST /telemetry",method="POST",status="202"} 120435

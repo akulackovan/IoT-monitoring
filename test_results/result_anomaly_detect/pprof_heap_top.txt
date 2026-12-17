@@ -1,0 +1,34 @@
+File: monitoring
+Build ID: e60ff76d9e441d243cad7430598e239ccd09b998
+Type: inuse_space
+Time: 2026-12-16 17:48:46 UTC
+Showing nodes accounting for 6566kB, 100% of 6566kB total
+      flat  flat%   sum%        cum   cum%
+ 2112.67kB 32.18% 32.18%  2112.67kB 32.18%  bufio.NewWriterSize (inline)
+ 1548.03kB 23.58% 55.75%  1548.03kB 23.58%  io.init.func1
+ 1184.27kB 18.04% 73.79%  1184.27kB 18.04%  runtime/pprof.StartCPUProfile
+ 1056.33kB 16.09% 89.88%  1056.33kB 16.09%  bufio.NewReaderSize (inline)
+  664.70kB 10.12%   100%   664.70kB 10.12%  main.main
+         0     0%   100%  1548.03kB 23.58%  bufio.(*Writer).Flush
+         0     0%   100%  2640.83kB 40.22%  github.com/redis/go-redis/v9/internal/pool.(*ConnPool).addIdleConn
+         0     0%   100%  2640.83kB 40.22%  github.com/redis/go-redis/v9/internal/pool.(*ConnPool).checkMinIdleConns.func1
+         0     0%   100%     3169kB 48.26%  github.com/redis/go-redis/v9/internal/pool.(*ConnPool).dialConn
+         0     0%   100%   528.17kB  8.04%  github.com/redis/go-redis/v9/internal/pool.(*ConnPool).newConn
+         0     0%   100%   528.17kB  8.04%  github.com/redis/go-redis/v9/internal/pool.(*ConnPool).queuedNewConn.func2
+         0     0%   100%     3169kB 48.26%  github.com/redis/go-redis/v9/internal/pool.NewConnWithBufferSize
+         0     0%   100%  1056.33kB 16.09%  github.com/redis/go-redis/v9/internal/proto.NewReaderSize (inline)
+         0     0%   100%  1548.03kB 23.58%  io.Copy (inline)
+         0     0%   100%  1548.03kB 23.58%  io.CopyN
+         0     0%   100%  1548.03kB 23.58%  io.copyBuffer
+         0     0%   100%  1548.03kB 23.58%  io.discard.ReadFrom
+         0     0%   100%  1184.27kB 18.04%  net/http.(*ServeMux).ServeHTTP
+         0     0%   100%  1548.03kB 23.58%  net/http.(*body).Close
+         0     0%   100%  1548.03kB 23.58%  net/http.(*chunkWriter).Write
+         0     0%   100%  1548.03kB 23.58%  net/http.(*chunkWriter).writeHeader
+         0     0%   100%  2732.30kB 41.61%  net/http.(*conn).serve
+         0     0%   100%  1548.03kB 23.58%  net/http.(*response).finishRequest
+         0     0%   100%  1184.27kB 18.04%  net/http.HandlerFunc.ServeHTTP
+         0     0%   100%  1184.27kB 18.04%  net/http.serverHandler.ServeHTTP
+         0     0%   100%  1184.27kB 18.04%  net/http/pprof.Profile
+         0     0%   100%   664.70kB 10.12%  runtime.main
+         0     0%   100%  1548.03kB 23.58%  sync.(*Pool).Get

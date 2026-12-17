@@ -1,0 +1,4 @@
+curl avg=4.26 ms (n=2000)
+curl p50=3.75 ms
+curl p95=7.48 ms
+curl p99=11.84 ms

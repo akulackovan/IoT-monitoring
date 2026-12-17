@@ -1,0 +1,128 @@
+{
+  "uid": "iot-dashboard",
+  "title": "IoT Monitoring Dashboard",
+  "timezone": "browser",
+  "schemaVersion": 38,
+  "refresh": "5s",
+  "panels": [
+    {
+      "id": 1,
+      "title": "Throughput (RPS)",
+      "type": "timeseries",
+      "gridPos": { "h": 8, "w": 12, "x": 0, "y": 0 },
+      "targets": [
+        {
+          "expr": "sum(rate(http_requests_total[1m]))",
+          "legendFormat": "Total RPS",
+          "refId": "A"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Latency p95 (ms)",
+      "type": "timeseries",
+      "gridPos": { "h": 8, "w": 12, "x": 12, "y": 0 },
+      "targets": [
+        {
+          "expr": "histogram_quantile(0.95, sum(rate(http_request_duration_seconds_bucket[1m])) by (le)) * 1000",
+          "legendFormat": "p95 latency",
+          "refId": "A"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Anomalies Rate (per min)",
+      "type": "timeseries",
+      "gridPos": { "h": 8, "w": 16, "x": 0, "y": 8 },
+      "targets": [
+        {
+          "expr": "sum(increase(anomalies_detected_total[1m]))",
+          "legendFormat": "Detected Anomalies",
+          "refId": "A"
+        },
+        {
+          "expr": "sum(increase(anomalies_real_total[1m]))",
+          "legendFormat": "Real Anomalies",
+          "refId": "B"
+        },
+        {
+          "expr": "sum(increase(anomalies_false_positive_total[1m]))",
+          "legendFormat": "False Positive",
+          "refId": "C"
+        },
+        {
+          "expr": "sum(increase(anomalies_false_negative_total[1m]))",
+          "legendFormat": "False Negative",
+          "refId": "D"
+        },
+        {
+          "expr": "sum(increase(anomalies_detected_total[1m])) - sum(increase(anomalies_false_positive_total[1m]))",
+          "legendFormat": "True Positive (TP)",
+          "refId": "E"
+        }
+
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Detection Recall (%)",
+      "type": "stat",
+      "gridPos": { "h": 4, "w": 8, "x": 16, "y": 8 },
+      "targets": [
+        {
+          "expr": "(sum(anomalies_detected_total) - sum(anomalies_false_positive_total)) / sum(anomalies_real_total) * 100",
+          "legendFormat": "Recall %",
+          "refId": "A"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "False Positive Rate (%)",
+      "type": "stat",
+      "gridPos": { "h": 4, "w": 8, "x": 16, "y": 12 },
+      "targets": [
+        {
+          "expr": "sum(increase(anomalies_false_positive_total[1m])) / (sum(increase(anomalies_request_total[1m])) - sum(increase(anomalies_real_total[1m]))) * 100",
+          "legendFormat": "FPR %",
+          "refId": "A"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "type": "alertlist",
+      "title": "Active Alerts (Prometheus / Alertmanager)",
+      "gridPos": { "h": 6, "w": 24, "x": 0, "y": 16 },
+      "options": {
+        "showOptions": "current",
+        "maxItems": 10,
+        "sortOrder": 1,
+        "dashboardAlerts": false,
+        "alertName": "",
+        "stateFilter": {
+          "firing": true,
+          "pending": true,
+          "noData": false,
+          "normal": true,
+          "error": true
+        }
+      }
+    },
+    {
+      "id": 7,
+      "title": "Pods (replicas)",
+      "type": "stat",
+      "gridPos": { "h": 4, "w": 6, "x": 0, "y": 24 },
+      "targets": [
+        {
+          "expr": "count(kube_pod_info{namespace=\"monitoring\", pod=~\"monitoring-app-.*\"})",
+          "legendFormat": "Pods",
+          "refId": "A"
+        }
+      ]
+    }
+  ]
+}

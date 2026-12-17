@@ -1,0 +1,213 @@
+# HELP anomalies_detected_total Number of detected anomalies (z-score > 2)
+# TYPE anomalies_detected_total gauge
+anomalies_detected_total 1197
+# HELP anomalies_false_negative_total Number of false negative anomalies
+# TYPE anomalies_false_negative_total gauge
+anomalies_false_negative_total 155
+# HELP anomalies_false_positive_total Number of false positive anomalies
+# TYPE anomalies_false_positive_total gauge
+anomalies_false_positive_total 306
+# HELP anomalies_real_total Number of real anomalies
+# TYPE anomalies_real_total gauge
+anomalies_real_total 1046
+# HELP anomalies_request_total Number of all request for check anomalies
+# TYPE anomalies_request_total gauge
+anomalies_request_total 41684
+# HELP go_gc_duration_seconds A summary of the wall-time pause (stop-the-world) duration in garbage collection cycles.
+# TYPE go_gc_duration_seconds summary
+go_gc_duration_seconds{quantile="0"} 3.6969e-05
+go_gc_duration_seconds{quantile="0.25"} 5.1095e-05
+go_gc_duration_seconds{quantile="0.5"} 8.9804e-05
+go_gc_duration_seconds{quantile="0.75"} 0.000202386
+go_gc_duration_seconds{quantile="1"} 0.007597187
+go_gc_duration_seconds_sum 0.157088049
+go_gc_duration_seconds_count 545
+# HELP go_gc_gogc_percent Heap size target percentage configured by the user, otherwise 100. This value is set by the GOGC environment variable, and the runtime/debug.SetGCPercent function. Sourced from /gc/gogc:percent.
+# TYPE go_gc_gogc_percent gauge
+go_gc_gogc_percent 100
+# HELP go_gc_gomemlimit_bytes Go runtime memory limit configured by the user, otherwise math.MaxInt64. This value is set by the GOMEMLIMIT environment variable, and the runtime/debug.SetMemoryLimit function. Sourced from /gc/gomemlimit:bytes.
+# TYPE go_gc_gomemlimit_bytes gauge
+go_gc_gomemlimit_bytes 9.223372036854776e+18
+# HELP go_goroutines Number of goroutines that currently exist.
+# TYPE go_goroutines gauge
+go_goroutines 86
+# HELP go_info Information about the Go environment.
+# TYPE go_info gauge
+go_info{version="go1.27.5"} 1
+# HELP go_memstats_alloc_bytes Number of bytes allocated in heap and currently in use. Equals to /memory/classes/heap/objects:bytes.
+# TYPE go_memstats_alloc_bytes gauge
+go_memstats_alloc_bytes 1.0864576e+07
+# HELP go_memstats_alloc_bytes_total Total number of bytes allocated in heap until now, even if released already. Equals to /gc/heap/allocs:bytes.
+# TYPE go_memstats_alloc_bytes_total counter
+go_memstats_alloc_bytes_total 3.812740808e+09
+# HELP go_memstats_buck_hash_sys_bytes Number of bytes used by the profiling bucket hash table. Equals to /memory/classes/profiling/buckets:bytes.
+# TYPE go_memstats_buck_hash_sys_bytes gauge
+go_memstats_buck_hash_sys_bytes 1.494672e+06
+# HELP go_memstats_frees_total Total number of heap objects frees. Equals to /gc/heap/frees:objects + /gc/heap/tiny/allocs:objects.
+# TYPE go_memstats_frees_total counter
+go_memstats_frees_total 4.0803229e+07
+# HELP go_memstats_gc_sys_bytes Number of bytes used for garbage collection system metadata. Equals to /memory/classes/metadata/other:bytes.
+# TYPE go_memstats_gc_sys_bytes gauge
+go_memstats_gc_sys_bytes 3.347696e+06
+# HELP go_memstats_heap_alloc_bytes Number of heap bytes allocated and currently in use, same as go_memstats_alloc_bytes. Equals to /memory/classes/heap/objects:bytes.
+# TYPE go_memstats_heap_alloc_bytes gauge
+go_memstats_heap_alloc_bytes 1.0864576e+07
+# HELP go_memstats_heap_idle_bytes Number of heap bytes waiting to be used. Equals to /memory/classes/heap/released:bytes + /memory/classes/heap/free:bytes.
+# TYPE go_memstats_heap_idle_bytes gauge
+go_memstats_heap_idle_bytes 1.019904e+07
+# HELP go_memstats_heap_inuse_bytes Number of heap bytes that are in use. Equals to /memory/classes/heap/objects:bytes + /memory/classes/heap/unused:bytes
+# TYPE go_memstats_heap_inuse_bytes gauge
+go_memstats_heap_inuse_bytes 1.3295616e+07
+# HELP go_memstats_heap_objects Number of currently allocated objects. Equals to /gc/heap/objects:objects.
+# TYPE go_memstats_heap_objects gauge
+go_memstats_heap_objects 24504
+# HELP go_memstats_heap_released_bytes Number of heap bytes released to OS. Equals to /memory/classes/heap/released:bytes.
+# TYPE go_memstats_heap_released_bytes gauge
+go_memstats_heap_released_bytes 3.858432e+06
+# HELP go_memstats_heap_sys_bytes Number of heap bytes obtained from system. Equals to /memory/classes/heap/objects:bytes + /memory/classes/heap/unused:bytes + /memory/classes/heap/released:bytes + /memory/classes/heap/free:bytes.
+# TYPE go_memstats_heap_sys_bytes gauge
+go_memstats_heap_sys_bytes 2.3494656e+07
+# HELP go_memstats_last_gc_time_seconds Number of seconds since 1970 of last garbage collection.
+# TYPE go_memstats_last_gc_time_seconds gauge
+go_memstats_last_gc_time_seconds 1.7973638873334265e+09
+# HELP go_memstats_mallocs_total Total number of heap objects allocated, both live and gc-ed. Semantically a counter version for go_memstats_heap_objects gauge. Equals to /gc/heap/allocs:objects + /gc/heap/tiny/allocs:objects.
+# TYPE go_memstats_mallocs_total counter
+go_memstats_mallocs_total 4.0827733e+07
+# HELP go_memstats_mcache_inuse_bytes Number of bytes in use by mcache structures. Equals to /memory/classes/metadata/mcache/inuse:bytes.
+# TYPE go_memstats_mcache_inuse_bytes gauge
+go_memstats_mcache_inuse_bytes 4592
+# HELP go_memstats_mcache_sys_bytes Number of bytes used for mcache structures obtained from system. Equals to /memory/classes/metadata/mcache/inuse:bytes + /memory/classes/metadata/mcache/free:bytes.
+# TYPE go_memstats_mcache_sys_bytes gauge
+go_memstats_mcache_sys_bytes 16072
+# HELP go_memstats_mspan_inuse_bytes Number of bytes in use by mspan structures. Equals to /memory/classes/metadata/mspan/inuse:bytes.
+# TYPE go_memstats_mspan_inuse_bytes gauge
+go_memstats_mspan_inuse_bytes 160000
+# HELP go_memstats_mspan_sys_bytes Number of bytes used for mspan structures obtained from system. Equals to /memory/classes/metadata/mspan/inuse:bytes + /memory/classes/metadata/mspan/free:bytes.
+# TYPE go_memstats_mspan_sys_bytes gauge
+go_memstats_mspan_sys_bytes 310080
+# HELP go_memstats_next_gc_bytes Number of heap bytes when next garbage collection will take place. Equals to /gc/heap/goal:bytes.
+# TYPE go_memstats_next_gc_bytes gauge
+go_memstats_next_gc_bytes 1.7841826e+07
+# HELP go_memstats_other_sys_bytes Number of bytes used for other system allocations. Equals to /memory/classes/other:bytes.
+# TYPE go_memstats_other_sys_bytes gauge
+go_memstats_other_sys_bytes 703360
+# HELP go_memstats_stack_inuse_bytes Number of bytes obtained from system for stack allocator in non-CGO environments. Equals to /memory/classes/heap/stacks:bytes.
+# TYPE go_memstats_stack_inuse_bytes gauge
+go_memstats_stack_inuse_bytes 1.671168e+06
+# HELP go_memstats_stack_sys_bytes Number of bytes obtained from system for stack allocator. Equals to /memory/classes/heap/stacks:bytes + /memory/classes/os-stacks:bytes.
+# TYPE go_memstats_stack_sys_bytes gauge
+go_memstats_stack_sys_bytes 1.671168e+06
+# HELP go_memstats_sys_bytes Number of bytes obtained from system. Equals to /memory/classes/total:byte.
+# TYPE go_memstats_sys_bytes gauge
+go_memstats_sys_bytes 3.1037704e+07
+# HELP go_sched_gomaxprocs_threads The current runtime.GOMAXPROCS setting, or the number of operating system threads that can execute user-level Go code simultaneously. Sourced from /sched/gomaxprocs:threads.
+# TYPE go_sched_gomaxprocs_threads gauge
+go_sched_gomaxprocs_threads 2
+# HELP go_threads Number of OS threads created.
+# TYPE go_threads gauge
+go_threads 7
+# HELP http_request_duration_seconds Request duration
+# TYPE http_request_duration_seconds histogram
+http_request_duration_seconds_bucket{endpoint="GET /analyze/{id}",method="GET",le="0.001"} 756809
+http_request_duration_seconds_bucket{endpoint="GET /analyze/{id}",method="GET",le="0.005"} 766856
+http_request_duration_seconds_bucket{endpoint="GET /analyze/{id}",method="GET",le="0.01"} 767713
+http_request_duration_seconds_bucket{endpoint="GET /analyze/{id}",method="GET",le="0.025"} 768562
+http_request_duration_seconds_bucket{endpoint="GET /analyze/{id}",method="GET",le="0.05"} 770277
+http_request_duration_seconds_bucket{endpoint="GET /analyze/{id}",method="GET",le="0.1"} 772272
+http_request_duration_seconds_bucket{endpoint="GET /analyze/{id}",method="GET",le="0.5"} 772272
+http_request_duration_seconds_bucket{endpoint="GET /analyze/{id}",method="GET",le="+Inf"} 772272
+http_request_duration_seconds_sum{endpoint="GET /analyze/{id}",method="GET"} 270.2439044030023
+http_request_duration_seconds_count{endpoint="GET /analyze/{id}",method="GET"} 772272
+http_request_duration_seconds_bucket{endpoint="GET /metrics",method="GET",le="0.001"} 118
+http_request_duration_seconds_bucket{endpoint="GET /metrics",method="GET",le="0.005"} 409
+http_request_duration_seconds_bucket{endpoint="GET /metrics",method="GET",le="0.01"} 425
+http_request_duration_seconds_bucket{endpoint="GET /metrics",method="GET",le="0.025"} 430
+http_request_duration_seconds_bucket{endpoint="GET /metrics",method="GET",le="0.05"} 430
+http_request_duration_seconds_bucket{endpoint="GET /metrics",method="GET",le="0.1"} 430
+http_request_duration_seconds_bucket{endpoint="GET /metrics",method="GET",le="0.5"} 430
+http_request_duration_seconds_bucket{endpoint="GET /metrics",method="GET",le="+Inf"} 430
+http_request_duration_seconds_sum{endpoint="GET /metrics",method="GET"} 0.8465192450000002
+http_request_duration_seconds_count{endpoint="GET /metrics",method="GET"} 430
+http_request_duration_seconds_bucket{endpoint="POST /api/v1/alerts",method="POST",le="0.001"} 5
+http_request_duration_seconds_bucket{endpoint="POST /api/v1/alerts",method="POST",le="0.005"} 5
+http_request_duration_seconds_bucket{endpoint="POST /api/v1/alerts",method="POST",le="0.01"} 5
+http_request_duration_seconds_bucket{endpoint="POST /api/v1/alerts",method="POST",le="0.025"} 5
+http_request_duration_seconds_bucket{endpoint="POST /api/v1/alerts",method="POST",le="0.05"} 5
+http_request_duration_seconds_bucket{endpoint="POST /api/v1/alerts",method="POST",le="0.1"} 5
+http_request_duration_seconds_bucket{endpoint="POST /api/v1/alerts",method="POST",le="0.5"} 5
+http_request_duration_seconds_bucket{endpoint="POST /api/v1/alerts",method="POST",le="+Inf"} 5
+http_request_duration_seconds_sum{endpoint="POST /api/v1/alerts",method="POST"} 0.000881334
+http_request_duration_seconds_count{endpoint="POST /api/v1/alerts",method="POST"} 5
+http_request_duration_seconds_bucket{endpoint="POST /mode/{mode}",method="POST",le="0.001"} 23
+http_request_duration_seconds_bucket{endpoint="POST /mode/{mode}",method="POST",le="0.005"} 23
+http_request_duration_seconds_bucket{endpoint="POST /mode/{mode}",method="POST",le="0.01"} 23
+http_request_duration_seconds_bucket{endpoint="POST /mode/{mode}",method="POST",le="0.025"} 23
+http_request_duration_seconds_bucket{endpoint="POST /mode/{mode}",method="POST",le="0.05"} 23
+http_request_duration_seconds_bucket{endpoint="POST /mode/{mode}",method="POST",le="0.1"} 23
+http_request_duration_seconds_bucket{endpoint="POST /mode/{mode}",method="POST",le="0.5"} 23
+http_request_duration_seconds_bucket{endpoint="POST /mode/{mode}",method="POST",le="+Inf"} 23
+http_request_duration_seconds_sum{endpoint="POST /mode/{mode}",method="POST"} 0.00041418699999999994
+http_request_duration_seconds_count{endpoint="POST /mode/{mode}",method="POST"} 23
+http_request_duration_seconds_bucket{endpoint="POST /reset",method="POST",le="0.001"} 22
+http_request_duration_seconds_bucket{endpoint="POST /reset",method="POST",le="0.005"} 32
+http_request_duration_seconds_bucket{endpoint="POST /reset",method="POST",le="0.01"} 32
+http_request_duration_seconds_bucket{endpoint="POST /reset",method="POST",le="0.025"} 32
+http_request_duration_seconds_bucket{endpoint="POST /reset",method="POST",le="0.05"} 33
+http_request_duration_seconds_bucket{endpoint="POST /reset",method="POST",le="0.1"} 33
+http_request_duration_seconds_bucket{endpoint="POST /reset",method="POST",le="0.5"} 33
+http_request_duration_seconds_bucket{endpoint="POST /reset",method="POST",le="+Inf"} 33
+http_request_duration_seconds_sum{endpoint="POST /reset",method="POST"} 0.067833377
+http_request_duration_seconds_count{endpoint="POST /reset",method="POST"} 33
+http_request_duration_seconds_bucket{endpoint="POST /telemetry",method="POST",le="0.001"} 325531
+http_request_duration_seconds_bucket{endpoint="POST /telemetry",method="POST",le="0.005"} 325943
+http_request_duration_seconds_bucket{endpoint="POST /telemetry",method="POST",le="0.01"} 325968
+http_request_duration_seconds_bucket{endpoint="POST /telemetry",method="POST",le="0.025"} 325974
+http_request_duration_seconds_bucket{endpoint="POST /telemetry",method="POST",le="0.05"} 325974
+http_request_duration_seconds_bucket{endpoint="POST /telemetry",method="POST",le="0.1"} 325974
+http_request_duration_seconds_bucket{endpoint="POST /telemetry",method="POST",le="0.5"} 325974
+http_request_duration_seconds_bucket{endpoint="POST /telemetry",method="POST",le="+Inf"} 325974
+http_request_duration_seconds_sum{endpoint="POST /telemetry",method="POST"} 12.738846056999822
+http_request_duration_seconds_count{endpoint="POST /telemetry",method="POST"} 325974
+# HELP http_requests_total Total number of HTTP requests
+# TYPE http_requests_total counter
+http_requests_total{endpoint="GET /analyze/{id}",method="GET",status="200"} 772272
+http_requests_total{endpoint="GET /metrics",method="GET",status="200"} 430
+http_requests_total{endpoint="POST /api/v1/alerts",method="POST",status="200"} 5
+http_requests_total{endpoint="POST /mode/{mode}",method="POST",status="200"} 23
+http_requests_total{endpoint="POST /reset",method="POST",status="200"} 33
+http_requests_total{endpoint="POST /telemetry",method="POST",status="202"} 325974
+# HELP process_cpu_seconds_total Total user and system CPU time spent in seconds.
+# TYPE process_cpu_seconds_total counter
+process_cpu_seconds_total 212.83
+# HELP process_max_fds Maximum number of open file descriptors.
+# TYPE process_max_fds gauge
+process_max_fds 1.048576e+06
+# HELP process_network_receive_bytes_total Number of bytes received by the process over the network.
+# TYPE process_network_receive_bytes_total counter
+process_network_receive_bytes_total 1.030487316e+09
+# HELP process_network_transmit_bytes_total Number of bytes sent by the process over the network.
+# TYPE process_network_transmit_bytes_total counter
+process_network_transmit_bytes_total 1.058144381e+09
+# HELP process_open_fds Number of open file descriptors.
+# TYPE process_open_fds gauge
+process_open_fds 156
+# HELP process_resident_memory_bytes Resident memory size in bytes.
+# TYPE process_resident_memory_bytes gauge
+process_resident_memory_bytes 3.5115008e+07
+# HELP process_start_time_seconds Start time of the process since unix epoch in seconds.
+# TYPE process_start_time_seconds gauge
+process_start_time_seconds 1.79736179666e+09
+# HELP process_virtual_memory_bytes Virtual memory size in bytes.
+# TYPE process_virtual_memory_bytes gauge
+process_virtual_memory_bytes 1.304072192e+09
+# HELP process_virtual_memory_max_bytes Maximum amount of virtual memory available in bytes.
+# TYPE process_virtual_memory_max_bytes gauge
+process_virtual_memory_max_bytes 1.8446744073709552e+19
+# HELP promhttp_metric_handler_requests_in_flight Current number of scrapes being served.
+# TYPE promhttp_metric_handler_requests_in_flight gauge
+promhttp_metric_handler_requests_in_flight 1
+# HELP promhttp_metric_handler_requests_total Total number of scrapes by HTTP status code.
+# TYPE promhttp_metric_handler_requests_total counter
+promhttp_metric_handler_requests_total{code="200"} 430
+promhttp_metric_handler_requests_total{code="500"} 0
+promhttp_metric_handler_requests_total{code="503"} 0

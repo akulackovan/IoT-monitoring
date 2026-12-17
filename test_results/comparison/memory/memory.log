@@ -1,0 +1,651 @@
+[2026-12-15 17:30:58,959] ubuntu-jammy/INFO/locust.main: Starting Locust 2.46.0
+[2026-12-15 17:30:59,192] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_191359464bbd422abe36eb3f69a38e50 (index 0) reported as ready. 1 workers connected.
+[2026-12-15 17:30:59,202] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_1794697ee5e14e99b86cc2563d043472 (index 1) reported as ready. 2 workers connected.
+[2026-12-15 17:30:59,207] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_391614a93ce54a99a68befe4bfb8d620 (index 2) reported as ready. 3 workers connected.
+[2026-12-15 17:30:59,209] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_df62cd7095944d4790b269c781de5c86 (index 3) reported as ready. 4 workers connected.
+[2026-12-15 17:30:59,222] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_009e289147df452da7b93a940e5b4fc2 (index 4) reported as ready. 5 workers connected.
+[2026-12-15 17:30:59,224] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_302b93b91c534336a87640ac8cf1e02e (index 5) reported as ready. 6 workers connected.
+[2026-12-15 17:30:59,224] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_34385f5d349845468a27673a3190753c (index 6) reported as ready. 7 workers connected.
+[2026-12-15 17:30:59,233] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_21ffedb88025440480e0c0dccfc5d878 (index 7) reported as ready. 8 workers connected.
+[2026-12-15 17:31:00,012] ubuntu-jammy/INFO/locust.main: Run time limit set to 60 seconds
+[2026-12-15 17:31:00,013] ubuntu-jammy/INFO/locust.runners: Sending spawn jobs of 50 users at 10.00 spawn rate to 8 ready workers
+[2026-12-15 17:31:04,802] ubuntu-jammy/INFO/locust.runners: All users spawned: {"IoTDeviceUser": 50} (50 total users)
+[2026-12-15 17:31:08,879] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 17:31:08,880] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 17:31:08,880] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 17:31:08,880] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 17:31:08,881] ubuntu-jammy/INFO/locust.runners: Worker 'ubuntu-jammy_21ffedb88025440480e0c0dccfc5d878' (index 7) quit. 0 workers ready.
+[2026-12-15 17:31:08,881] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 17:31:08,881] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 17:31:08,882] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 17:31:08,884] ubuntu-jammy/INFO/locust.runners: Worker 'ubuntu-jammy_df62cd7095944d4790b269c781de5c86' (index 3) quit. 0 workers ready.
+[2026-12-15 17:31:08,885] ubuntu-jammy/INFO/locust.runners: Worker 'ubuntu-jammy_009e289147df452da7b93a940e5b4fc2' (index 4) quit. 0 workers ready.
+[2026-12-15 17:31:08,888] ubuntu-jammy/INFO/locust.runners: Worker 'ubuntu-jammy_302b93b91c534336a87640ac8cf1e02e' (index 5) quit. 0 workers ready.
+[2026-12-15 17:31:08,890] ubuntu-jammy/INFO/locust.runners: Worker 'ubuntu-jammy_1794697ee5e14e99b86cc2563d043472' (index 1) quit. 0 workers ready.
+[2026-12-15 17:31:08,891] ubuntu-jammy/INFO/locust.runners: Worker 'ubuntu-jammy_34385f5d349845468a27673a3190753c' (index 6) quit. 0 workers ready.
+[2026-12-15 17:31:08,892] ubuntu-jammy/INFO/locust.runners: Worker 'ubuntu-jammy_191359464bbd422abe36eb3f69a38e50' (index 0) quit. 0 workers ready.
+[2026-12-15 17:31:08,954] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 17:31:08,964] ubuntu-jammy/INFO/locust.runners: Worker 'ubuntu-jammy_391614a93ce54a99a68befe4bfb8d620' (index 2) quit. 0 workers ready.
+[2026-12-15 17:31:08,966] ubuntu-jammy/INFO/locust.runners: The last worker quit, stopping test.
+[2026-12-15 17:31:09,168] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 17:31:09,201] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 17:31:09,211] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 17:31:09,224] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 17:31:29,023] ubuntu-jammy/INFO/locust.main: Starting Locust 2.46.0
+[2026-12-15 17:31:29,265] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_ae4254f1e41d41b6887251ae356342bf (index 0) reported as ready. 1 workers connected.
+[2026-12-15 17:31:29,272] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_50968fe91bb048778f5b5d4e9836891e (index 1) reported as ready. 2 workers connected.
+[2026-12-15 17:31:29,288] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_ccb48c1b1ee24713bf9be56ac8d9ca6f (index 2) reported as ready. 3 workers connected.
+[2026-12-15 17:31:29,295] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_6e21039ef54544ab990da8cb40cd83ed (index 3) reported as ready. 4 workers connected.
+[2026-12-15 17:31:29,297] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_22cbf9b37cd94b468d33b2e114226bad (index 4) reported as ready. 5 workers connected.
+[2026-12-15 17:31:29,298] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_986dfcfd73474eef8b2653bc6117501a (index 5) reported as ready. 6 workers connected.
+[2026-12-15 17:31:29,298] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_6532f90763fa4136baad7433ee4fbebf (index 6) reported as ready. 7 workers connected.
+[2026-12-15 17:31:29,304] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_9098ad6dbadb4d4d852299a1b3b41ce4 (index 7) reported as ready. 8 workers connected.
+[2026-12-15 17:31:30,095] ubuntu-jammy/INFO/locust.main: Run time limit set to 60 seconds
+[2026-12-15 17:31:30,095] ubuntu-jammy/INFO/locust.runners: Sending spawn jobs of 50 users at 10.00 spawn rate to 8 ready workers
+[2026-12-15 17:31:34,905] ubuntu-jammy/INFO/locust.runners: All users spawned: {"IoTDeviceUser": 50} (50 total users)
+[2026-12-15 17:32:30,095] ubuntu-jammy/INFO/locust.main: --run-time limit reached, shutting down
+[2026-12-15 17:32:30,096] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 17:32:30,097] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 17:32:30,096] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 17:32:30,097] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 17:32:30,097] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 17:32:30,097] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 17:32:30,097] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 17:32:30,101] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 17:32:31,098] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 17:32:37,120] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 17:32:37,127] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 17:32:37,129] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 17:32:37,129] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 17:32:37,131] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 17:32:37,136] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 17:32:37,138] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 17:32:37,151] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 17:32:46,463] ubuntu-jammy/CRITICAL/locust.runners: Unhandled exception in greenlet: <Greenlet at 0x7f2b70d12020: <bound method WorkerRunner.worker of <locust.runners.WorkerRunner object at 0x7f2b70b2bd60>>>
+Traceback (most recent call last):
+  File "src/gevent/greenlet.py", line 900, in gevent._gevent_cgreenlet.Greenlet.run
+  File "/vagrant_data/final/iot-monitoring/loadtest/venv/lib/python3.10/site-packages/locust/runners.py", line 1364, in worker
+    self.handle_message(msg)
+  File "/vagrant_data/final/iot-monitoring/loadtest/venv/lib/python3.10/site-packages/locust/runners.py", line 1425, in handle_message
+    self.stop()
+  File "/vagrant_data/final/iot-monitoring/loadtest/venv/lib/python3.10/site-packages/locust/runners.py", line 385, in stop
+    caller = inspect.getframeinfo(inspect.stack()[1][0])
+  File "/usr/lib/python3.10/inspect.py", line 1673, in stack
+    return getouterframes(sys._getframe(1), context)
+  File "/usr/lib/python3.10/inspect.py", line 1650, in getouterframes
+    frameinfo = (frame,) + getframeinfo(frame, context)
+  File "/usr/lib/python3.10/inspect.py", line 1624, in getframeinfo
+    lines, lnum = findsource(frame)
+  File "/usr/lib/python3.10/inspect.py", line 952, in findsource
+    module = getmodule(object, file)
+  File "/usr/lib/python3.10/inspect.py", line 878, in getmodule
+    os.path.realpath(f)] = module.__name__
+  File "/usr/lib/python3.10/posixpath.py", line 393, in realpath
+    path, ok = _joinrealpath(filename[:0], filename, strict, {})
+  File "/usr/lib/python3.10/posixpath.py", line 428, in _joinrealpath
+    st = os.lstat(newpath)
+KeyboardInterrupt
+[2026-12-15 17:32:46,487] ubuntu-jammy/CRITICAL/locust.runners: Unhandled exception in greenlet: <Greenlet at 0x7f2b70d12020: <bound method WorkerRunner.worker of <locust.runners.WorkerRunner object at 0x7f2b70b2bd60>>>
+Traceback (most recent call last):
+  File "src/gevent/greenlet.py", line 900, in gevent._gevent_cgreenlet.Greenlet.run
+  File "/vagrant_data/final/iot-monitoring/loadtest/venv/lib/python3.10/site-packages/locust/runners.py", line 1364, in worker
+    self.handle_message(msg)
+  File "/vagrant_data/final/iot-monitoring/loadtest/venv/lib/python3.10/site-packages/locust/runners.py", line 1425, in handle_message
+    self.stop()
+  File "/vagrant_data/final/iot-monitoring/loadtest/venv/lib/python3.10/site-packages/locust/runners.py", line 385, in stop
+    caller = inspect.getframeinfo(inspect.stack()[1][0])
+  File "/usr/lib/python3.10/inspect.py", line 1673, in stack
+    return getouterframes(sys._getframe(1), context)
+  File "/usr/lib/python3.10/inspect.py", line 1650, in getouterframes
+    frameinfo = (frame,) + getframeinfo(frame, context)
+  File "/usr/lib/python3.10/inspect.py", line 1624, in getframeinfo
+    lines, lnum = findsource(frame)
+  File "/usr/lib/python3.10/inspect.py", line 952, in findsource
+    module = getmodule(object, file)
+  File "/usr/lib/python3.10/inspect.py", line 875, in getmodule
+    f = getabsfile(module)
+  File "/usr/lib/python3.10/inspect.py", line 844, in getabsfile
+    _filename = getsourcefile(object) or getfile(object)
+  File "/usr/lib/python3.10/inspect.py", line 826, in getsourcefile
+    if os.path.exists(filename):
+  File "/usr/lib/python3.10/genericpath.py", line 19, in exists
+    os.stat(path)
+KeyboardInterrupt
+[2026-12-15 17:32:46,521] ubuntu-jammy/CRITICAL/locust.runners: Unhandled exception in greenlet: <Greenlet at 0x7f2b70d12020: <bound method WorkerRunner.worker of <locust.runners.WorkerRunner object at 0x7f2b70b2bd60>>>
+Traceback (most recent call last):
+  File "src/gevent/greenlet.py", line 900, in gevent._gevent_cgreenlet.Greenlet.run
+  File "/vagrant_data/final/iot-monitoring/loadtest/venv/lib/python3.10/site-packages/locust/runners.py", line 1364, in worker
+    self.handle_message(msg)
+  File "/vagrant_data/final/iot-monitoring/loadtest/venv/lib/python3.10/site-packages/locust/runners.py", line 1425, in handle_message
+    self.stop()
+  File "/vagrant_data/final/iot-monitoring/loadtest/venv/lib/python3.10/site-packages/locust/runners.py", line 385, in stop
+    caller = inspect.getframeinfo(inspect.stack()[1][0])
+  File "/usr/lib/python3.10/inspect.py", line 1673, in stack
+    return getouterframes(sys._getframe(1), context)
+  File "/usr/lib/python3.10/inspect.py", line 1650, in getouterframes
+    frameinfo = (frame,) + getframeinfo(frame, context)
+  File "/usr/lib/python3.10/inspect.py", line 1624, in getframeinfo
+    lines, lnum = findsource(frame)
+  File "/usr/lib/python3.10/inspect.py", line 952, in findsource
+    module = getmodule(object, file)
+  File "/usr/lib/python3.10/inspect.py", line 878, in getmodule
+    os.path.realpath(f)] = module.__name__
+  File "/usr/lib/python3.10/posixpath.py", line 393, in realpath
+    path, ok = _joinrealpath(filename[:0], filename, strict, {})
+  File "/usr/lib/python3.10/posixpath.py", line 428, in _joinrealpath
+    st = os.lstat(newpath)
+KeyboardInterrupt
+[2026-12-15 17:32:46,555] ubuntu-jammy/CRITICAL/locust.runners: Unhandled exception in greenlet: <Greenlet at 0x7f2b70d12020: <bound method WorkerRunner.worker of <locust.runners.WorkerRunner object at 0x7f2b70b2bd60>>>
+Traceback (most recent call last):
+  File "src/gevent/greenlet.py", line 900, in gevent._gevent_cgreenlet.Greenlet.run
+  File "/vagrant_data/final/iot-monitoring/loadtest/venv/lib/python3.10/site-packages/locust/runners.py", line 1364, in worker
+    self.handle_message(msg)
+  File "/vagrant_data/final/iot-monitoring/loadtest/venv/lib/python3.10/site-packages/locust/runners.py", line 1425, in handle_message
+    self.stop()
+  File "/vagrant_data/final/iot-monitoring/loadtest/venv/lib/python3.10/site-packages/locust/runners.py", line 385, in stop
+    caller = inspect.getframeinfo(inspect.stack()[1][0])
+  File "/usr/lib/python3.10/inspect.py", line 1673, in stack
+    return getouterframes(sys._getframe(1), context)
+  File "/usr/lib/python3.10/inspect.py", line 1650, in getouterframes
+    frameinfo = (frame,) + getframeinfo(frame, context)
+  File "/usr/lib/python3.10/inspect.py", line 1624, in getframeinfo
+    lines, lnum = findsource(frame)
+  File "/usr/lib/python3.10/inspect.py", line 952, in findsource
+    module = getmodule(object, file)
+  File "/usr/lib/python3.10/inspect.py", line 878, in getmodule
+    os.path.realpath(f)] = module.__name__
+  File "/usr/lib/python3.10/posixpath.py", line 393, in realpath
+    path, ok = _joinrealpath(filename[:0], filename, strict, {})
+  File "/usr/lib/python3.10/posixpath.py", line 428, in _joinrealpath
+    st = os.lstat(newpath)
+KeyboardInterrupt
+[2026-12-15 17:32:46,569] ubuntu-jammy/CRITICAL/locust.runners: Unhandled exception in greenlet: <Greenlet at 0x7f2b70d12020: <bound method WorkerRunner.worker of <locust.runners.WorkerRunner object at 0x7f2b70b2bd60>>>
+Traceback (most recent call last):
+  File "src/gevent/greenlet.py", line 900, in gevent._gevent_cgreenlet.Greenlet.run
+  File "/vagrant_data/final/iot-monitoring/loadtest/venv/lib/python3.10/site-packages/locust/runners.py", line 1364, in worker
+    self.handle_message(msg)
+  File "/vagrant_data/final/iot-monitoring/loadtest/venv/lib/python3.10/site-packages/locust/runners.py", line 1425, in handle_message
+    self.stop()
+  File "/vagrant_data/final/iot-monitoring/loadtest/venv/lib/python3.10/site-packages/locust/runners.py", line 385, in stop
+    caller = inspect.getframeinfo(inspect.stack()[1][0])
+  File "/usr/lib/python3.10/inspect.py", line 1673, in stack
+    return getouterframes(sys._getframe(1), context)
+  File "/usr/lib/python3.10/inspect.py", line 1650, in getouterframes
+    frameinfo = (frame,) + getframeinfo(frame, context)
+  File "/usr/lib/python3.10/inspect.py", line 1624, in getframeinfo
+    lines, lnum = findsource(frame)
+  File "/usr/lib/python3.10/inspect.py", line 952, in findsource
+    module = getmodule(object, file)
+  File "/usr/lib/python3.10/inspect.py", line 878, in getmodule
+    os.path.realpath(f)] = module.__name__
+  File "/usr/lib/python3.10/posixpath.py", line 393, in realpath
+    path, ok = _joinrealpath(filename[:0], filename, strict, {})
+  File "/usr/lib/python3.10/posixpath.py", line 428, in _joinrealpath
+    st = os.lstat(newpath)
+KeyboardInterrupt
+[2026-12-15 17:32:46,573] ubuntu-jammy/CRITICAL/locust.runners: Unhandled exception in greenlet: <Greenlet at 0x7f2b70d12020: <bound method WorkerRunner.worker of <locust.runners.WorkerRunner object at 0x7f2b70b2bd60>>>
+Traceback (most recent call last):
+  File "src/gevent/greenlet.py", line 900, in gevent._gevent_cgreenlet.Greenlet.run
+  File "/vagrant_data/final/iot-monitoring/loadtest/venv/lib/python3.10/site-packages/locust/runners.py", line 1364, in worker
+    self.handle_message(msg)
+  File "/vagrant_data/final/iot-monitoring/loadtest/venv/lib/python3.10/site-packages/locust/runners.py", line 1425, in handle_message
+    self.stop()
+  File "/vagrant_data/final/iot-monitoring/loadtest/venv/lib/python3.10/site-packages/locust/runners.py", line 385, in stop
+    caller = inspect.getframeinfo(inspect.stack()[1][0])
+  File "/usr/lib/python3.10/inspect.py", line 1673, in stack
+    return getouterframes(sys._getframe(1), context)
+  File "/usr/lib/python3.10/inspect.py", line 1650, in getouterframes
+    frameinfo = (frame,) + getframeinfo(frame, context)
+  File "/usr/lib/python3.10/inspect.py", line 1624, in getframeinfo
+    lines, lnum = findsource(frame)
+  File "/usr/lib/python3.10/inspect.py", line 952, in findsource
+    module = getmodule(object, file)
+  File "/usr/lib/python3.10/inspect.py", line 878, in getmodule
+    os.path.realpath(f)] = module.__name__
+  File "/usr/lib/python3.10/posixpath.py", line 393, in realpath
+    path, ok = _joinrealpath(filename[:0], filename, strict, {})
+  File "/usr/lib/python3.10/posixpath.py", line 428, in _joinrealpath
+    st = os.lstat(newpath)
+KeyboardInterrupt
+[2026-12-15 17:32:46,592] ubuntu-jammy/CRITICAL/locust.runners: Unhandled exception in greenlet: <Greenlet at 0x7f2b70d12020: <bound method WorkerRunner.worker of <locust.runners.WorkerRunner object at 0x7f2b70b2bd60>>>
+Traceback (most recent call last):
+  File "src/gevent/greenlet.py", line 900, in gevent._gevent_cgreenlet.Greenlet.run
+  File "/vagrant_data/final/iot-monitoring/loadtest/venv/lib/python3.10/site-packages/locust/runners.py", line 1364, in worker
+    self.handle_message(msg)
+  File "/vagrant_data/final/iot-monitoring/loadtest/venv/lib/python3.10/site-packages/locust/runners.py", line 1425, in handle_message
+    self.stop()
+  File "/vagrant_data/final/iot-monitoring/loadtest/venv/lib/python3.10/site-packages/locust/runners.py", line 385, in stop
+    caller = inspect.getframeinfo(inspect.stack()[1][0])
+  File "/usr/lib/python3.10/inspect.py", line 1673, in stack
+    return getouterframes(sys._getframe(1), context)
+  File "/usr/lib/python3.10/inspect.py", line 1650, in getouterframes
+    frameinfo = (frame,) + getframeinfo(frame, context)
+  File "/usr/lib/python3.10/inspect.py", line 1624, in getframeinfo
+    lines, lnum = findsource(frame)
+  File "/usr/lib/python3.10/inspect.py", line 952, in findsource
+    module = getmodule(object, file)
+  File "/usr/lib/python3.10/inspect.py", line 878, in getmodule
+    os.path.realpath(f)] = module.__name__
+  File "/usr/lib/python3.10/posixpath.py", line 393, in realpath
+    path, ok = _joinrealpath(filename[:0], filename, strict, {})
+  File "/usr/lib/python3.10/posixpath.py", line 428, in _joinrealpath
+    st = os.lstat(newpath)
+KeyboardInterrupt
+[2026-12-15 17:32:46,593] ubuntu-jammy/CRITICAL/locust.runners: Unhandled exception in greenlet: <Greenlet at 0x7f2b70d12020: <bound method WorkerRunner.worker of <locust.runners.WorkerRunner object at 0x7f2b70b2bd60>>>
+Traceback (most recent call last):
+  File "src/gevent/greenlet.py", line 900, in gevent._gevent_cgreenlet.Greenlet.run
+  File "/vagrant_data/final/iot-monitoring/loadtest/venv/lib/python3.10/site-packages/locust/runners.py", line 1364, in worker
+    self.handle_message(msg)
+  File "/vagrant_data/final/iot-monitoring/loadtest/venv/lib/python3.10/site-packages/locust/runners.py", line 1425, in handle_message
+    self.stop()
+  File "/vagrant_data/final/iot-monitoring/loadtest/venv/lib/python3.10/site-packages/locust/runners.py", line 385, in stop
+    caller = inspect.getframeinfo(inspect.stack()[1][0])
+  File "/usr/lib/python3.10/inspect.py", line 1673, in stack
+    return getouterframes(sys._getframe(1), context)
+  File "/usr/lib/python3.10/inspect.py", line 1650, in getouterframes
+    frameinfo = (frame,) + getframeinfo(frame, context)
+  File "/usr/lib/python3.10/inspect.py", line 1624, in getframeinfo
+    lines, lnum = findsource(frame)
+  File "/usr/lib/python3.10/inspect.py", line 952, in findsource
+    module = getmodule(object, file)
+  File "/usr/lib/python3.10/inspect.py", line 878, in getmodule
+    os.path.realpath(f)] = module.__name__
+  File "/usr/lib/python3.10/posixpath.py", line 393, in realpath
+    path, ok = _joinrealpath(filename[:0], filename, strict, {})
+  File "/usr/lib/python3.10/posixpath.py", line 428, in _joinrealpath
+    st = os.lstat(newpath)
+KeyboardInterrupt
+[2026-12-15 17:33:19,504] ubuntu-jammy/INFO/locust.main: Starting Locust 2.46.0
+[2026-12-15 17:33:19,707] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_c5070acfe6a04489ab4073af79c578e3 (index 0) reported as ready. 1 workers connected.
+[2026-12-15 17:33:19,720] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_cbd333491ca14300984d9d81fe4a71f7 (index 1) reported as ready. 2 workers connected.
+[2026-12-15 17:33:19,736] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_8fdf669eac66465386c9129f70a5e101 (index 2) reported as ready. 3 workers connected.
+[2026-12-15 17:33:19,738] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_c8c4c42d65644e1f97062ae4886e1ef6 (index 3) reported as ready. 4 workers connected.
+[2026-12-15 17:33:19,748] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_1730902737a648228fbe0f01ef0f2d2e (index 4) reported as ready. 5 workers connected.
+[2026-12-15 17:33:19,759] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_e1ea2eb4dc424a9c91c37d051ccb62fa (index 5) reported as ready. 6 workers connected.
+[2026-12-15 17:33:19,764] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_f2a6de9e7c3547228712eaa3eb73d658 (index 6) reported as ready. 7 workers connected.
+[2026-12-15 17:33:19,765] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_93bce7c954b1452aa642e8f298753222 (index 7) reported as ready. 8 workers connected.
+[2026-12-15 17:33:20,584] ubuntu-jammy/INFO/locust.main: Run time limit set to 60 seconds
+[2026-12-15 17:33:20,585] ubuntu-jammy/INFO/locust.runners: Sending spawn jobs of 50 users at 20.00 spawn rate to 8 ready workers
+[2026-12-15 17:33:23,364] ubuntu-jammy/INFO/locust.runners: All users spawned: {"IoTDeviceUser": 50} (50 total users)
+[2026-12-15 17:34:20,584] ubuntu-jammy/INFO/locust.main: --run-time limit reached, shutting down
+[2026-12-15 17:34:20,585] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 17:34:20,585] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 17:34:20,585] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 17:34:20,586] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 17:34:20,585] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 17:34:20,587] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 17:34:20,585] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 17:34:20,587] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 17:34:21,586] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 17:34:36,145] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 17:34:36,189] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 17:34:36,215] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 17:34:36,269] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 17:34:36,281] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 17:34:36,293] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 17:34:36,305] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 17:34:36,305] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 17:35:40,096] ubuntu-jammy/INFO/locust.main: Starting Locust 2.46.0
+[2026-12-15 17:35:40,442] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_4881ee3edc1e426da06cfaed182814ce (index 0) reported as ready. 1 workers connected.
+[2026-12-15 17:35:40,506] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_401c7e12bbd948a49f77e6a7cba9f640 (index 1) reported as ready. 2 workers connected.
+[2026-12-15 17:35:40,512] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_651903704b654347b18d3cf6a6ece7d5 (index 2) reported as ready. 3 workers connected.
+[2026-12-15 17:35:40,516] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_a3de22c8257e4c74a4698bebdf89e0f2 (index 3) reported as ready. 4 workers connected.
+[2026-12-15 17:35:40,523] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_f73a861d94ca4716988dfa23c0b46776 (index 4) reported as ready. 5 workers connected.
+[2026-12-15 17:35:40,524] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_c773a8deb3c14ad0b904740620d279a9 (index 5) reported as ready. 6 workers connected.
+[2026-12-15 17:35:40,529] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_0be30db9d96442ef98c43692c1084610 (index 6) reported as ready. 7 workers connected.
+[2026-12-15 17:35:40,530] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_a508fcd910b846e986cfbbef69b75e99 (index 7) reported as ready. 8 workers connected.
+[2026-12-15 17:35:41,284] ubuntu-jammy/INFO/locust.main: Run time limit set to 60 seconds
+[2026-12-15 17:35:41,284] ubuntu-jammy/INFO/locust.runners: Sending spawn jobs of 60 users at 20.00 spawn rate to 8 ready workers
+[2026-12-15 17:35:44,292] ubuntu-jammy/INFO/locust.runners: Spawning is complete and report waittime is expired, but not all reports received from workers: {"IoTDeviceUser": 38} (38 total users)
+[2026-12-15 17:36:41,284] ubuntu-jammy/INFO/locust.main: --run-time limit reached, shutting down
+[2026-12-15 17:36:41,285] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 17:36:41,285] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 17:36:41,285] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 17:36:41,286] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 17:36:41,286] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 17:36:41,286] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 17:36:41,287] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 17:36:41,286] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 17:36:42,288] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 17:36:57,623] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 17:36:57,658] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 17:36:57,676] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 17:36:57,693] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 17:36:57,697] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 17:36:57,728] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 17:36:57,747] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 17:36:57,756] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 18:03:17,696] ubuntu-jammy/INFO/locust.main: Starting Locust 2.46.0
+[2026-12-15 18:03:18,075] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_998eca55d0bb46438c4e37b604b05f14 (index 0) reported as ready. 1 workers connected.
+[2026-12-15 18:03:18,077] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_f2e757c8e5ac49d6a723731da70e2e06 (index 1) reported as ready. 2 workers connected.
+[2026-12-15 18:03:18,096] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_0761789d72d348458f0029318d7190ab (index 2) reported as ready. 3 workers connected.
+[2026-12-15 18:03:18,117] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_7f7fe30792344687b9bfb376ce2f427a (index 3) reported as ready. 4 workers connected.
+[2026-12-15 18:03:18,134] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_6cf8fb7cf74d4f07854201e33d7be830 (index 4) reported as ready. 5 workers connected.
+[2026-12-15 18:03:18,135] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_c9ed3b925bc34f418caa6dd4b0e3178f (index 5) reported as ready. 6 workers connected.
+[2026-12-15 18:03:18,142] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_7150ec4e7e6244d5abee18fadda6a7cc (index 6) reported as ready. 7 workers connected.
+[2026-12-15 18:03:18,144] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_27f1dcb57acc4aeb9cdfce8b8109f3f8 (index 7) reported as ready. 8 workers connected.
+[2026-12-15 18:03:18,807] ubuntu-jammy/INFO/locust.main: Run time limit set to 60 seconds
+[2026-12-15 18:03:18,808] ubuntu-jammy/INFO/locust.runners: Sending spawn jobs of 60 users at 20.00 spawn rate to 8 ready workers
+[2026-12-15 18:03:21,816] ubuntu-jammy/INFO/locust.runners: Spawning is complete and report waittime is expired, but not all reports received from workers: {"IoTDeviceUser": 0} (0 total users)
+[2026-12-15 18:03:22,814] ubuntu-jammy/INFO/locust.runners: Worker ubuntu-jammy_998eca55d0bb46438c4e37b604b05f14 failed to send heartbeat, setting state to missing.
+[2026-12-15 18:03:22,814] ubuntu-jammy/INFO/locust.runners: Worker ubuntu-jammy_f2e757c8e5ac49d6a723731da70e2e06 failed to send heartbeat, setting state to missing.
+[2026-12-15 18:03:22,815] ubuntu-jammy/INFO/locust.runners: Worker ubuntu-jammy_0761789d72d348458f0029318d7190ab failed to send heartbeat, setting state to missing.
+[2026-12-15 18:03:22,815] ubuntu-jammy/INFO/locust.runners: Worker ubuntu-jammy_7f7fe30792344687b9bfb376ce2f427a failed to send heartbeat, setting state to missing.
+[2026-12-15 18:03:22,815] ubuntu-jammy/INFO/locust.runners: Worker ubuntu-jammy_6cf8fb7cf74d4f07854201e33d7be830 failed to send heartbeat, setting state to missing.
+[2026-12-15 18:03:22,816] ubuntu-jammy/INFO/locust.runners: Worker ubuntu-jammy_c9ed3b925bc34f418caa6dd4b0e3178f failed to send heartbeat, setting state to missing.
+[2026-12-15 18:03:22,816] ubuntu-jammy/INFO/locust.runners: Worker ubuntu-jammy_7150ec4e7e6244d5abee18fadda6a7cc failed to send heartbeat, setting state to missing.
+[2026-12-15 18:03:22,817] ubuntu-jammy/INFO/locust.runners: Worker ubuntu-jammy_27f1dcb57acc4aeb9cdfce8b8109f3f8 failed to send heartbeat, setting state to missing.
+[2026-12-15 18:03:22,817] ubuntu-jammy/INFO/locust.runners: The last worker went missing, stopping test.
+[2026-12-15 18:03:41,345] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_7f7fe30792344687b9bfb376ce2f427a (index 3) reported that it has stopped
+[2026-12-15 18:03:41,347] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_7f7fe30792344687b9bfb376ce2f427a (index 3) reported as ready. 1 workers connected.
+[2026-12-15 18:03:41,944] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_f2e757c8e5ac49d6a723731da70e2e06 (index 1) reported that it has stopped
+[2026-12-15 18:03:41,945] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_f2e757c8e5ac49d6a723731da70e2e06 (index 1) reported as ready. 2 workers connected.
+[2026-12-15 18:03:41,998] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_c9ed3b925bc34f418caa6dd4b0e3178f (index 5) reported that it has stopped
+[2026-12-15 18:03:41,999] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_c9ed3b925bc34f418caa6dd4b0e3178f (index 5) reported as ready. 3 workers connected.
+[2026-12-15 18:03:42,018] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_998eca55d0bb46438c4e37b604b05f14 (index 0) reported that it has stopped
+[2026-12-15 18:03:42,022] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_998eca55d0bb46438c4e37b604b05f14 (index 0) reported as ready. 4 workers connected.
+[2026-12-15 18:03:42,081] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_6cf8fb7cf74d4f07854201e33d7be830 (index 4) reported that it has stopped
+[2026-12-15 18:03:42,081] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_6cf8fb7cf74d4f07854201e33d7be830 (index 4) reported as ready. 5 workers connected.
+[2026-12-15 18:03:42,136] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_27f1dcb57acc4aeb9cdfce8b8109f3f8 (index 7) reported that it has stopped
+[2026-12-15 18:03:42,137] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_27f1dcb57acc4aeb9cdfce8b8109f3f8 (index 7) reported as ready. 6 workers connected.
+[2026-12-15 18:03:42,144] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_7150ec4e7e6244d5abee18fadda6a7cc (index 6) reported that it has stopped
+[2026-12-15 18:03:42,144] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_7150ec4e7e6244d5abee18fadda6a7cc (index 6) reported as ready. 7 workers connected.
+[2026-12-15 18:03:42,151] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_0761789d72d348458f0029318d7190ab (index 2) reported that it has stopped
+[2026-12-15 18:03:42,152] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_0761789d72d348458f0029318d7190ab (index 2) reported as ready. 8 workers connected.
+[2026-12-15 18:04:18,808] ubuntu-jammy/INFO/locust.main: --run-time limit reached, shutting down
+[2026-12-15 18:04:18,809] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 18:04:18,809] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 18:04:18,809] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 18:04:18,810] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 18:04:18,810] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 18:04:18,811] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 18:04:18,810] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 18:04:18,811] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 18:04:18,811] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 18:04:18,810] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 18:04:18,812] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 18:04:18,812] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 18:04:18,812] ubuntu-jammy/INFO/locust.runners: Worker 'ubuntu-jammy_7f7fe30792344687b9bfb376ce2f427a' (index 3) quit. 7 workers ready.
+[2026-12-15 18:04:18,828] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 18:04:18,828] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 18:04:18,828] ubuntu-jammy/INFO/locust.runners: Worker 'ubuntu-jammy_f2e757c8e5ac49d6a723731da70e2e06' (index 1) quit. 6 workers ready.
+[2026-12-15 18:04:18,828] ubuntu-jammy/INFO/locust.runners: Worker 'ubuntu-jammy_7150ec4e7e6244d5abee18fadda6a7cc' (index 6) quit. 5 workers ready.
+[2026-12-15 18:04:18,829] ubuntu-jammy/INFO/locust.runners: Worker 'ubuntu-jammy_27f1dcb57acc4aeb9cdfce8b8109f3f8' (index 7) quit. 4 workers ready.
+[2026-12-15 18:04:18,828] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 18:04:18,829] ubuntu-jammy/INFO/locust.runners: Worker 'ubuntu-jammy_0761789d72d348458f0029318d7190ab' (index 2) quit. 3 workers ready.
+[2026-12-15 18:04:18,833] ubuntu-jammy/INFO/locust.runners: Worker 'ubuntu-jammy_6cf8fb7cf74d4f07854201e33d7be830' (index 4) quit. 2 workers ready.
+[2026-12-15 18:04:18,833] ubuntu-jammy/INFO/locust.runners: Worker 'ubuntu-jammy_998eca55d0bb46438c4e37b604b05f14' (index 0) quit. 1 workers ready.
+[2026-12-15 18:04:18,835] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 18:04:18,836] ubuntu-jammy/INFO/locust.runners: Worker 'ubuntu-jammy_c9ed3b925bc34f418caa6dd4b0e3178f' (index 5) quit. 0 workers ready.
+[2026-12-15 18:04:18,838] ubuntu-jammy/INFO/locust.runners: The last worker quit, stopping test.
+[2026-12-15 18:04:19,820] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 18:06:12,453] ubuntu-jammy/INFO/locust.main: Starting Locust 2.46.0
+[2026-12-15 18:06:12,638] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_9128bf232dc343f7b04d5381b50f72d4 (index 0) reported as ready. 1 workers connected.
+[2026-12-15 18:06:12,667] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_8dd31011278a40268f8159f16325cc86 (index 1) reported as ready. 2 workers connected.
+[2026-12-15 18:06:12,674] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_719eda002d8445ebb44ef1f7ba81ec05 (index 2) reported as ready. 3 workers connected.
+[2026-12-15 18:06:12,684] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_835afa9ee5eb4e59b243d68cb2f0e2e8 (index 3) reported as ready. 4 workers connected.
+[2026-12-15 18:06:12,696] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_0b6ce4aae6ca42a587a539a1fcc35e08 (index 4) reported as ready. 5 workers connected.
+[2026-12-15 18:06:12,698] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_c9934e923ff44e29aa869fc9afe1d83b (index 5) reported as ready. 6 workers connected.
+[2026-12-15 18:06:12,706] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_4478467abfb74087924971118f27ba93 (index 6) reported as ready. 7 workers connected.
+[2026-12-15 18:06:12,707] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_a7ac953d37bb407a99b45a1ef7336bdc (index 7) reported as ready. 8 workers connected.
+[2026-12-15 18:06:13,515] ubuntu-jammy/INFO/locust.main: Run time limit set to 60 seconds
+[2026-12-15 18:06:13,516] ubuntu-jammy/INFO/locust.runners: Sending spawn jobs of 60 users at 20.00 spawn rate to 8 ready workers
+[2026-12-15 18:06:16,351] ubuntu-jammy/INFO/locust.runners: All users spawned: {"IoTDeviceUser": 60} (60 total users)
+[2026-12-15 18:07:13,516] ubuntu-jammy/INFO/locust.main: --run-time limit reached, shutting down
+[2026-12-15 18:07:13,517] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 18:07:13,517] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 18:07:13,517] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 18:07:13,517] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 18:07:13,517] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 18:07:13,517] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 18:07:13,518] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 18:07:13,520] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 18:07:14,520] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 18:07:28,788] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 18:07:28,845] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 18:07:28,854] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 18:07:28,862] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 18:07:28,874] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 18:07:28,896] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 18:07:28,917] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 18:07:28,919] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 18:21:54,580] ubuntu-jammy/INFO/locust.main: Starting Locust 2.46.0
+[2026-12-15 18:21:54,943] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_731c045401064406aed925310df15189 (index 0) reported as ready. 1 workers connected.
+[2026-12-15 18:21:54,945] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_7bc51eed98c54b45b708c2107b91883a (index 1) reported as ready. 2 workers connected.
+[2026-12-15 18:21:54,949] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_7621209102ea4c82afedad978f3a42d6 (index 2) reported as ready. 3 workers connected.
+[2026-12-15 18:21:54,958] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_8a3eca4010a74b77a1c06214875263b7 (index 3) reported as ready. 4 workers connected.
+[2026-12-15 18:21:54,960] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_e2997a44ed624dca8d8e6a0d83e5ada4 (index 4) reported as ready. 5 workers connected.
+[2026-12-15 18:21:54,960] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_7bda25e355554a6386a975aca598baec (index 5) reported as ready. 6 workers connected.
+[2026-12-15 18:21:54,963] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_0dfa75bea4654f4cb95a8d7847485dd2 (index 6) reported as ready. 7 workers connected.
+[2026-12-15 18:21:54,964] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_38549f0af4b9422eadcaff775f56e466 (index 7) reported as ready. 8 workers connected.
+[2026-12-15 18:21:55,787] ubuntu-jammy/INFO/locust.main: Run time limit set to 60 seconds
+[2026-12-15 18:21:55,788] ubuntu-jammy/INFO/locust.runners: Sending spawn jobs of 60 users at 20.00 spawn rate to 8 ready workers
+[2026-12-15 18:21:58,793] ubuntu-jammy/INFO/locust.runners: Spawning is complete and report waittime is expired, but not all reports received from workers: {"IoTDeviceUser": 54} (54 total users)
+[2026-12-15 18:22:55,788] ubuntu-jammy/INFO/locust.main: --run-time limit reached, shutting down
+[2026-12-15 18:22:55,790] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 18:22:55,790] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 18:22:55,793] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 18:22:55,797] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 18:22:55,794] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 18:22:55,794] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 18:22:55,793] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 18:22:55,797] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 18:22:56,790] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 18:23:10,398] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 18:23:10,480] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 18:23:10,494] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 18:23:10,499] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 18:23:10,511] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 18:23:10,521] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 18:23:10,530] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 18:23:10,539] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 18:25:55,813] ubuntu-jammy/INFO/locust.main: Starting Locust 2.46.0
+[2026-12-15 18:25:56,028] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_caece2cb2664491fa8d35080b45db5bc (index 0) reported as ready. 1 workers connected.
+[2026-12-15 18:25:56,032] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_514cae5baea44619b2ef58078119f92e (index 1) reported as ready. 2 workers connected.
+[2026-12-15 18:25:56,045] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_d9169f201281498cbf20692487dcab42 (index 2) reported as ready. 3 workers connected.
+[2026-12-15 18:25:56,057] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_f881a772bda041a3897e253d6fdc0ffd (index 3) reported as ready. 4 workers connected.
+[2026-12-15 18:25:56,064] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_1bfb10c378ce4a08aa32347d34b51778 (index 4) reported as ready. 5 workers connected.
+[2026-12-15 18:25:56,065] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_78dbc79f5cc24c869a2b9695bd121e8b (index 5) reported as ready. 6 workers connected.
+[2026-12-15 18:25:56,067] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_cd77ab8462a84cea824a2154f0e8a491 (index 6) reported as ready. 7 workers connected.
+[2026-12-15 18:25:56,068] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_f5e3b9caa88d45f0b64c3e8042c5da36 (index 7) reported as ready. 8 workers connected.
+[2026-12-15 18:25:56,880] ubuntu-jammy/INFO/locust.main: Run time limit set to 60 seconds
+[2026-12-15 18:25:56,881] ubuntu-jammy/INFO/locust.runners: Sending spawn jobs of 70 users at 20.00 spawn rate to 8 ready workers
+[2026-12-15 18:26:00,808] ubuntu-jammy/INFO/locust.runners: All users spawned: {"IoTDeviceUser": 70} (70 total users)
+[2026-12-15 18:26:56,881] ubuntu-jammy/INFO/locust.main: --run-time limit reached, shutting down
+[2026-12-15 18:26:56,882] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 18:26:56,882] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 18:26:56,882] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 18:26:56,882] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 18:26:56,882] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 18:26:56,883] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 18:26:56,883] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 18:26:56,883] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 18:26:57,884] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 18:27:13,252] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 18:27:13,270] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 18:27:13,308] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 18:27:13,352] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 18:27:13,361] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 18:27:13,379] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 18:27:13,384] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 18:27:13,396] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 18:28:37,972] ubuntu-jammy/INFO/locust.main: Starting Locust 2.46.0
+[2026-12-15 18:28:38,236] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_683f62793de246cab45bb31217508f1e (index 0) reported as ready. 1 workers connected.
+[2026-12-15 18:28:38,258] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_aad60490ded441e5a185b93360e36d9e (index 1) reported as ready. 2 workers connected.
+[2026-12-15 18:28:38,288] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_97276ebfae0b446aa6e3be56be2524fc (index 2) reported as ready. 3 workers connected.
+[2026-12-15 18:28:38,289] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_ae1128ac96e14212b1fd19220114dbd6 (index 3) reported as ready. 4 workers connected.
+[2026-12-15 18:28:38,296] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_a28740db57134c798f6bf96196a360c4 (index 4) reported as ready. 5 workers connected.
+[2026-12-15 18:28:38,296] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_1115bfaa259d48f8a67f2fd8d795d2b1 (index 5) reported as ready. 6 workers connected.
+[2026-12-15 18:28:38,297] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_d1885e200c314e22958a8feb3f170abc (index 6) reported as ready. 7 workers connected.
+[2026-12-15 18:28:38,299] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_c9853b5c29e34b3f815c84b92bc85136 (index 7) reported as ready. 8 workers connected.
+[2026-12-15 18:28:39,082] ubuntu-jammy/INFO/locust.main: Run time limit set to 60 seconds
+[2026-12-15 18:28:39,083] ubuntu-jammy/INFO/locust.runners: Sending spawn jobs of 70 users at 20.00 spawn rate to 8 ready workers
+[2026-12-15 18:28:43,096] ubuntu-jammy/INFO/locust.runners: Spawning is complete and report waittime is expired, but not all reports received from workers: {"IoTDeviceUser": 51} (51 total users)
+[2026-12-15 18:29:39,082] ubuntu-jammy/INFO/locust.main: --run-time limit reached, shutting down
+[2026-12-15 18:29:39,083] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 18:29:39,083] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 18:29:39,084] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 18:29:39,084] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 18:29:39,083] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 18:29:39,084] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 18:29:39,084] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 18:29:39,084] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 18:29:40,085] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 18:30:00,589] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 18:30:00,641] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 18:30:00,681] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 18:30:00,815] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 18:30:00,851] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 18:30:00,859] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 18:30:00,901] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 18:30:00,910] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 18:33:52,472] ubuntu-jammy/INFO/locust.main: Starting Locust 2.46.0
+[2026-12-15 18:33:52,801] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_11bdd263a8ee4df8b026199ffba9308c (index 0) reported as ready. 1 workers connected.
+[2026-12-15 18:33:52,808] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_9e5d1688b5294343a6c02d603866f41d (index 1) reported as ready. 2 workers connected.
+[2026-12-15 18:33:52,822] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_5846f0a72c014d0d85d2e9a34cf463d3 (index 2) reported as ready. 3 workers connected.
+[2026-12-15 18:33:52,825] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_bf6de11c1bf44bc3a5a2df4cdacbe04c (index 3) reported as ready. 4 workers connected.
+[2026-12-15 18:33:52,827] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_7d0ced6715614e8e9a26188c62e5a53c (index 4) reported as ready. 5 workers connected.
+[2026-12-15 18:33:52,828] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_9ec57da78445406186e8c4935fd4616f (index 5) reported as ready. 6 workers connected.
+[2026-12-15 18:33:52,829] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_d1dd7ec378e44711b94fcfe4d32ac65f (index 6) reported as ready. 7 workers connected.
+[2026-12-15 18:33:52,836] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_ebc63744cadd44eea83c2f2af6609e75 (index 7) reported as ready. 8 workers connected.
+[2026-12-15 18:33:53,582] ubuntu-jammy/INFO/locust.main: Run time limit set to 60 seconds
+[2026-12-15 18:33:53,583] ubuntu-jammy/INFO/locust.runners: Sending spawn jobs of 60 users at 20.00 spawn rate to 8 ready workers
+[2026-12-15 18:33:56,585] ubuntu-jammy/INFO/locust.runners: All users spawned: {"IoTDeviceUser": 60} (60 total users)
+[2026-12-15 18:34:53,583] ubuntu-jammy/INFO/locust.main: --run-time limit reached, shutting down
+[2026-12-15 18:34:53,584] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 18:34:53,584] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 18:34:53,584] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 18:34:53,584] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 18:34:53,584] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 18:34:53,584] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 18:34:53,584] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 18:34:53,585] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 18:34:54,588] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 18:35:13,844] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 18:35:14,027] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 18:35:14,046] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 18:35:14,087] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 18:35:14,189] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 18:35:14,221] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 18:35:14,230] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 18:35:14,262] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 18:39:03,217] ubuntu-jammy/INFO/locust.main: Starting Locust 2.46.0
+[2026-12-15 18:39:03,535] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_fbe6950a588843609083f5b0791836ee (index 0) reported as ready. 1 workers connected.
+[2026-12-15 18:39:03,560] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_f432d33654b34d59909cff4949a184f6 (index 1) reported as ready. 2 workers connected.
+[2026-12-15 18:39:03,593] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_584c9dd0b18c4898b0ec09e0d39b8ad8 (index 2) reported as ready. 3 workers connected.
+[2026-12-15 18:39:03,597] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_e4fa9c70fcb84f2fbdaa9d3e6be2aa8c (index 3) reported as ready. 4 workers connected.
+[2026-12-15 18:39:03,602] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_dff5544f4f154d389eaa25994ae1b090 (index 4) reported as ready. 5 workers connected.
+[2026-12-15 18:39:03,603] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_3653dde422624b85bf56f8a21107cee5 (index 5) reported as ready. 6 workers connected.
+[2026-12-15 18:39:03,612] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_04048fd9269a4fa49484d4a844d0214b (index 6) reported as ready. 7 workers connected.
+[2026-12-15 18:39:03,612] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_f1646d4d5eee4319834cd10e1932ce68 (index 7) reported as ready. 8 workers connected.
+[2026-12-15 18:39:04,359] ubuntu-jammy/INFO/locust.main: Run time limit set to 60 seconds
+[2026-12-15 18:39:04,361] ubuntu-jammy/INFO/locust.runners: Sending spawn jobs of 60 users at 20.00 spawn rate to 8 ready workers
+[2026-12-15 18:39:07,331] ubuntu-jammy/INFO/locust.runners: All users spawned: {"IoTDeviceUser": 60} (60 total users)
+[2026-12-15 18:40:04,359] ubuntu-jammy/INFO/locust.main: --run-time limit reached, shutting down
+[2026-12-15 18:40:04,360] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 18:40:04,360] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 18:40:04,360] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 18:40:04,362] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 18:40:04,362] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 18:40:04,362] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 18:40:04,365] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 18:40:04,366] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 18:40:05,363] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 18:40:22,621] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 18:40:22,717] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 18:40:22,796] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 18:40:22,807] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 18:40:22,821] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 18:40:22,831] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 18:40:22,870] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 18:40:22,883] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 19:14:57,833] ubuntu-jammy/INFO/locust.main: Starting Locust 2.46.0
+[2026-12-15 19:14:58,156] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_797e1e447f614015b730130e6048a374 (index 0) reported as ready. 1 workers connected.
+[2026-12-15 19:14:58,165] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_481855815f514afe8ba604bf25ddd78f (index 1) reported as ready. 2 workers connected.
+[2026-12-15 19:14:58,190] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_62b3fb3d33834a19aa3ca65c4e4ed802 (index 2) reported as ready. 3 workers connected.
+[2026-12-15 19:14:58,191] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_2e04bf8d5f074854bf98c12e614f2487 (index 3) reported as ready. 4 workers connected.
+[2026-12-15 19:14:58,194] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_33a9ef9d56624a409670cfe2862163b9 (index 4) reported as ready. 5 workers connected.
+[2026-12-15 19:14:58,197] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_8e9adb25577c4328b1e75e2f5a0a7178 (index 5) reported as ready. 6 workers connected.
+[2026-12-15 19:14:58,240] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_b07675ae663c494da51003daa766fa09 (index 6) reported as ready. 7 workers connected.
+[2026-12-15 19:14:58,241] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_2f63a6d99ce24166875e887f23e397f9 (index 7) reported as ready. 8 workers connected.
+[2026-12-15 19:14:58,961] ubuntu-jammy/INFO/locust.main: Run time limit set to 60 seconds
+[2026-12-15 19:14:58,962] ubuntu-jammy/INFO/locust.runners: Sending spawn jobs of 60 users at 20.00 spawn rate to 8 ready workers
+[2026-12-15 19:15:01,824] ubuntu-jammy/INFO/locust.runners: All users spawned: {"IoTDeviceUser": 60} (60 total users)
+[2026-12-15 19:15:58,961] ubuntu-jammy/INFO/locust.main: --run-time limit reached, shutting down
+[2026-12-15 19:15:58,962] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 19:15:58,962] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 19:15:58,963] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 19:15:58,963] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 19:15:58,963] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 19:15:58,963] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 19:15:58,963] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 19:15:58,963] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 19:15:59,964] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 19:16:16,572] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 19:16:16,643] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 19:16:16,760] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 19:16:16,848] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 19:16:16,924] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 19:16:16,924] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 19:16:16,940] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 19:16:16,942] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 19:32:51,554] ubuntu-jammy/INFO/locust.main: Starting Locust 2.46.0
+[2026-12-15 19:32:51,853] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_e5d8bd634bde471b8286d4e107d6e51c (index 0) reported as ready. 1 workers connected.
+[2026-12-15 19:32:51,877] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_7d7b432f01fa44bcb4eea9c6e3843afd (index 1) reported as ready. 2 workers connected.
+[2026-12-15 19:32:51,884] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_30752cee611c47f1b2bf51415e8501d8 (index 2) reported as ready. 3 workers connected.
+[2026-12-15 19:32:51,886] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_19233536a81048fcaf6ba7609330b653 (index 3) reported as ready. 4 workers connected.
+[2026-12-15 19:32:51,894] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_4a3af677af1a4452956cff69c907e231 (index 4) reported as ready. 5 workers connected.
+[2026-12-15 19:32:51,895] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_eaccd5a6a1864b679a6dccd0e97c753a (index 5) reported as ready. 6 workers connected.
+[2026-12-15 19:32:51,899] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_e65ee05fc87d4ee4bfe866400604726f (index 6) reported as ready. 7 workers connected.
+[2026-12-15 19:32:51,910] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_f135a7f3d29d4da5bc266758e9825387 (index 7) reported as ready. 8 workers connected.
+[2026-12-15 19:32:52,719] ubuntu-jammy/INFO/locust.main: Run time limit set to 60 seconds
+[2026-12-15 19:32:52,721] ubuntu-jammy/INFO/locust.runners: Sending spawn jobs of 60 users at 20.00 spawn rate to 8 ready workers
+[2026-12-15 19:32:55,728] ubuntu-jammy/INFO/locust.runners: Spawning is complete and report waittime is expired, but not all reports received from workers: {"IoTDeviceUser": 56} (56 total users)
+[2026-12-15 19:33:52,719] ubuntu-jammy/INFO/locust.main: --run-time limit reached, shutting down
+[2026-12-15 19:33:52,720] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 19:33:52,720] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 19:33:52,720] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 19:33:52,721] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 19:33:52,721] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 19:33:52,721] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 19:33:52,721] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 19:33:52,722] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 19:33:53,730] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 19:34:11,536] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 19:34:11,564] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 19:34:11,618] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 19:34:11,657] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 19:34:11,674] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 19:34:11,709] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 19:34:11,724] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 19:34:11,730] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 19:38:46,624] ubuntu-jammy/INFO/locust.main: Starting Locust 2.46.0
+[2026-12-15 19:38:46,818] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_506985a725964eec824c8b3b1289b4fc (index 0) reported as ready. 1 workers connected.
+[2026-12-15 19:38:46,840] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_7fdbdfa9625d429eb1447b8218fd98c0 (index 1) reported as ready. 2 workers connected.
+[2026-12-15 19:38:46,851] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_b580e374633a43daa608e63e23aafcb4 (index 2) reported as ready. 3 workers connected.
+[2026-12-15 19:38:46,852] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_830f66704cfa46639711cf67c215bc8d (index 3) reported as ready. 4 workers connected.
+[2026-12-15 19:38:46,860] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_3cd0b3c6622b42f7a1ec686f93b46e91 (index 4) reported as ready. 5 workers connected.
+[2026-12-15 19:38:46,861] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_821a406df88944798ddebae662cfadce (index 5) reported as ready. 6 workers connected.
+[2026-12-15 19:38:46,862] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_c3c3a9e1e7424961a76ea1716b80d845 (index 6) reported as ready. 7 workers connected.
+[2026-12-15 19:38:46,863] ubuntu-jammy/INFO/locust.runners: ubuntu-jammy_565ee22edd8e4db6af41f4182648461c (index 7) reported as ready. 8 workers connected.
+[2026-12-15 19:38:47,700] ubuntu-jammy/INFO/locust.main: Run time limit set to 60 seconds
+[2026-12-15 19:38:47,701] ubuntu-jammy/INFO/locust.runners: Sending spawn jobs of 70 users at 20.00 spawn rate to 8 ready workers
+[2026-12-15 19:38:51,708] ubuntu-jammy/INFO/locust.runners: Spawning is complete and report waittime is expired, but not all reports received from workers: {"IoTDeviceUser": 62} (62 total users)
+[2026-12-15 19:39:47,701] ubuntu-jammy/INFO/locust.main: --run-time limit reached, shutting down
+[2026-12-15 19:39:47,702] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 19:39:47,702] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 19:39:47,702] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 19:39:47,702] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 19:39:47,704] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 19:39:47,705] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 19:39:47,705] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 19:39:47,706] ubuntu-jammy/INFO/locust.runners: Got quit message from master, shutting down...
+[2026-12-15 19:39:48,703] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 19:40:06,098] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 19:40:06,102] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 19:40:06,110] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 19:40:06,184] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 19:40:06,231] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 19:40:06,312] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 19:40:06,323] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)
+[2026-12-15 19:40:06,324] ubuntu-jammy/INFO/locust.main: Shutting down (exit code 0)

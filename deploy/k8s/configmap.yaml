@@ -1,0 +1,22 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: app-config
+  namespace: monitoring
+data:
+  # Основные настройки сервера и аналитики
+  PORT: "8080"
+  SERVER_HOST: "0.0.0.0"
+  QUEUE_SIZE: "5000"
+  WORKERS_TELEMETRY: "4"
+
+  # Настройки подключения к Redis в Kubernetes
+  USE_CACHE: "true"
+  REDIS_HOST: "monitoring-redis-master"
+  REDIS_PORT: "6379"
+  REDIS_USER: "default"
+  REDIS_DB: "0"
+  REDIS_MAX_RETRIES: "5"
+  REDIS_DIAL_TIMEOUT: "10s"
+  REDIS_TIMEOUT: "5s"
+  REDIS_TTL: "5m"

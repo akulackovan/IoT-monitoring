@@ -1,0 +1,59 @@
+alertmanager:
+  enabled: true
+  config:
+    global:
+      resolve_timeout: 5m
+    route:
+      receiver: 'webhook'
+      group_wait: 10s
+      group_interval: 10s
+      repeat_interval: 1h
+    receivers:
+      - name: 'webhook'
+        webhook_configs:
+          - url: 'http://monitoring-app.monitoring.svc.cluster.local:8080/api/v1/alerts'
+
+
+server:
+  persistentVolume:
+    enabled: false
+  resources:
+    requests:
+      memory: "256Mi"
+      cpu: "100m"
+    limits:
+      memory: "512Mi"
+      cpu: "500m"
+
+extraScrapeConfigs: |
+  - job_name: 'monitoring-app'
+    scrape_interval: 5s
+    kubernetes_sd_configs:
+      - role: pod
+        namespaces:
+          names:
+            - monitoring
+    relabel_configs:
+      - source_labels: [__meta_kubernetes_pod_label_app]
+        action: keep
+        regex: monitoring-app
+      - source_labels: [__meta_kubernetes_pod_ip]
+        action: replace
+        target_label: __address__
+        replacement: ${1}:8080
+
+
+serverFiles:
+  alerting_rules.yml:
+    groups:
+      - name: instance_alerts
+        rules:
+          - alert: AnomalyAlert
+            expr: sum(increase(anomalies_detected_total[1m])) > 5
+            for: 15s
+            labels:
+              severity: critical
+            annotations:
+              summary: "High anomaly rate detected"
+              description: "Detected anomalies count is above 5 per minute (current value: {{ $value }})."
+

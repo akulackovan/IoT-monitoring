@@ -1,0 +1,23 @@
+{
+    "device": "sensor-0",
+    "cpu_info": {
+        "last_value": 26.69646904762221,
+        "rolling_avg": 24.929994411834123,
+        "z_score": 1.5389393599112509,
+        "false_positive_anomaly_count": 12,
+        "false_negative_anomaly_count": 1,
+        "found_anomaly_count": 41,
+        "real_anomaly_count": 30,
+        "last_is_anomaly": false
+    },
+    "rps_info": {
+        "last_value": 322.2283266113126,
+        "rolling_avg": 300.1898489953294,
+        "z_score": 1.28995873569765,
+        "false_positive_anomaly_count": 17,
+        "false_negative_anomaly_count": 1,
+        "found_anomaly_count": 48,
+        "real_anomaly_count": 32,
+        "last_is_anomaly": false
+    }
+}
