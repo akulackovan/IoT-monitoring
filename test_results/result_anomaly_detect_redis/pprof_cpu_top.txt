@@ -1,0 +1,14 @@
+File: monitoring
+Build ID: cf52189e16a13c4aadeb5375c2db5f9cb6522a37
+Type: cpu
+Time: 2026-12-17 19:47:14 UTC
+Duration: 10s, Total samples = 10ms (  0.1%)
+Showing nodes accounting for 10ms, 100% of 10ms total
+      flat  flat%   sum%        cum   cum%
+      10ms   100%   100%       10ms   100%  internal/runtime/syscall/linux.Syscall6
+         0     0%   100%       10ms   100%  internal/runtime/syscall/linux.EpollWait
+         0     0%   100%       10ms   100%  runtime.findRunnable
+         0     0%   100%       10ms   100%  runtime.mcall
+         0     0%   100%       10ms   100%  runtime.netpoll
+         0     0%   100%       10ms   100%  runtime.park_m
+         0     0%   100%       10ms   100%  runtime.schedule

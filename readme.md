@@ -365,3 +365,35 @@ maxmemory-policy allkeys-lru
 #### Alertmanager
 
 ![Alertmanager](images/alert.png)
+
+
+### Тестирование full-redis
+
+Аналогичное тестирование было проведено в режиме full-redis.
+
+```
+./run_anomaly_detect_test5min_redis.sh
+```
+
+Результаты тестирования представлены в папке [test_results/result_anomaly_detect_redis](test_results/result_anomaly_detect_redis).
+
+HPA поднял реплики с 2 до 5.
+
+#### Основная статистика
+
+| Type | Name | Request Count | Failure Count | Median Response Time | Average Response Time | Min Response Time | Max Response Time | Average Content Size | Requests/s | Failures/s |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| GET | /analyze/[id] cached | 269580 | 0 | 48 | 49.95 | 0.88 | 862.11 | 474.94 | 898.93 | 0.0 |
+| POST | /telemetry | 115890 | 0 | 4 | 5.96 | 0.80 | 824.29 | 0.0 | 386.44 | 0.0 |
+| | Aggregated | 385470 | 0 | 46 | 36.72 | 0.80 | 862.11 | 332.15 | 1285.37 | 0.0 |
+
+
+#### Перцентили времени отклика (мс)
+
+| Type | Name | 50% | 66% | 75% | 80% | 90% | 95% | 98% | 99% | 99.9% | 99.99% | 100% |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| GET | /analyze/[id] cached | 48 | 50 | 52 | 53 | 57 | 62 | 71 | 80 | 110 | 760 | 860 |
+| POST | /telemetry | 4 | 6 | 7 | 8 | 12 | 15 | 20 | 24 | 41 | 67 | 820 |
+| | Aggregated | 46 | 48 | 50 | 51 | 55 | 59 | 67 | 75 | 100 | 740 | 860 |
+
+Разница с memory ~3%, RAM быстрее сети, вычисление O(1).

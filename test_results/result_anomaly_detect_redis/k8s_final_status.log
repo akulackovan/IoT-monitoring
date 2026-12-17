@@ -1,0 +1,16 @@
+NAME                                                     READY   STATUS    RESTARTS   AGE
+pod/grafana-7f58789687-z4psw                             1/1     Running   0          68m
+pod/monitoring-app-5648948d45-5tqjl                      1/1     Running   0          4m59s
+pod/monitoring-app-5648948d45-gr29n                      1/1     Running   0          5m14s
+pod/monitoring-app-5648948d45-pzjbx                      1/1     Running   0          67m
+pod/monitoring-app-5648948d45-r5wh7                      1/1     Running   0          67m
+pod/monitoring-app-5648948d45-wxjfs                      1/1     Running   0          5m14s
+pod/monitoring-redis-master-0                            1/1     Running   0          68m
+pod/prometheus-alertmanager-0                            2/2     Running   0          68m
+pod/prometheus-kube-state-metrics-788fbc5d89-l2mkt       1/1     Running   0          68m
+pod/prometheus-prometheus-node-exporter-gslfk            1/1     Running   0          68m
+pod/prometheus-prometheus-pushgateway-7fb9d4849f-x6rcp   1/1     Running   0          68m
+pod/prometheus-server-6c49567f7c-p2rq9                   2/2     Running   0          68m
+
+NAME                                                     REFERENCE                   TARGETS        MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/monitoring-app-hpa   Deployment/monitoring-app   cpu: 73%/70%   2         5         5          67m

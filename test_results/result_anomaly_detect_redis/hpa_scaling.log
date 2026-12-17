@@ -1,0 +1,8 @@
+NAME                 REFERENCE                   TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+monitoring-app-hpa   Deployment/monitoring-app   cpu: 2%/70%   2         5         2          62m
+monitoring-app-hpa   Deployment/monitoring-app   cpu: 2%/70%   2         5         4          62m
+monitoring-app-hpa   Deployment/monitoring-app   cpu: 2%/70%   2         5         5          63m
+monitoring-app-hpa   Deployment/monitoring-app   cpu: 71%/70%   2         5         5          64m
+monitoring-app-hpa   Deployment/monitoring-app   cpu: 70%/70%   2         5         5          65m
+monitoring-app-hpa   Deployment/monitoring-app   cpu: 67%/70%   2         5         5          66m
+monitoring-app-hpa   Deployment/monitoring-app   cpu: 73%/70%   2         5         5          67m

@@ -1,0 +1,40 @@
+File: monitoring
+Build ID: cf52189e16a13c4aadeb5375c2db5f9cb6522a37
+Type: inuse_space
+Time: 2026-12-17 19:47:24 UTC
+Showing nodes accounting for 2223.86kB, 100% of 2223.86kB total
+      flat  flat%   sum%        cum   cum%
+  655.29kB 29.47% 29.47%   655.29kB 29.47%  compress/flate.NewWriter (inline)
+  528.17kB 23.75% 53.22%   528.17kB 23.75%  bufio.NewWriterSize (inline)
+  528.17kB 23.75% 76.97%   528.17kB 23.75%  github.com/redis/go-redis/v9/maintnotifications.newHandoffWorkerManager
+  512.23kB 23.03%   100%   512.23kB 23.03%  runtime.mallocgc
+         0     0%   100%   655.29kB 29.47%  bufio.(*Writer).Flush
+         0     0%   100%   655.29kB 29.47%  compress/gzip.(*Writer).Write
+         0     0%   100%   655.29kB 29.47%  github.com/prometheus/client_golang/prometheus/promhttp.HandlerForTransactional.func1
+         0     0%   100%   655.29kB 29.47%  github.com/prometheus/client_golang/prometheus/promhttp.InstrumentHandlerCounter.func1
+         0     0%   100%   655.29kB 29.47%  github.com/prometheus/client_golang/prometheus/promhttp.InstrumentHandlerInFlight.func1
+         0     0%   100%   655.29kB 29.47%  github.com/prometheus/common/expfmt.MetricFamilyToText
+         0     0%   100%   655.29kB 29.47%  github.com/prometheus/common/expfmt.MetricFamilyToText.func1
+         0     0%   100%   655.29kB 29.47%  github.com/prometheus/common/expfmt.NewEncoder.func7
+         0     0%   100%   655.29kB 29.47%  github.com/prometheus/common/expfmt.encoderCloser.Encode
+         0     0%   100%   528.17kB 23.75%  github.com/redis/go-redis/v9.(*baseClient).enableMaintNotificationsUpgrades
+         0     0%   100%   528.17kB 23.75%  github.com/redis/go-redis/v9.NewClient
+         0     0%   100%   528.17kB 23.75%  github.com/redis/go-redis/v9/internal/pool.(*ConnPool).addIdleConn
+         0     0%   100%   528.17kB 23.75%  github.com/redis/go-redis/v9/internal/pool.(*ConnPool).checkMinIdleConns.func1
+         0     0%   100%   528.17kB 23.75%  github.com/redis/go-redis/v9/internal/pool.(*ConnPool).dialConn
+         0     0%   100%   528.17kB 23.75%  github.com/redis/go-redis/v9/internal/pool.NewConnWithBufferSize
+         0     0%   100%   528.17kB 23.75%  github.com/redis/go-redis/v9/maintnotifications.(*Manager).InitPoolHookForPool
+         0     0%   100%   528.17kB 23.75%  github.com/redis/go-redis/v9/maintnotifications.NewPoolHookWithPoolSize
+         0     0%   100%   528.17kB 23.75%  iot-monitoring/internal/cache.NewRedisStorage
+         0     0%   100%   655.29kB 29.47%  iot-monitoring/internal/metrics.MetricsMiddleware.func1
+         0     0%   100%   528.17kB 23.75%  main.main
+         0     0%   100%   655.29kB 29.47%  net/http.(*ServeMux).ServeHTTP
+         0     0%   100%   655.29kB 29.47%  net/http.(*conn).serve
+         0     0%   100%   655.29kB 29.47%  net/http.HandlerFunc.ServeHTTP
+         0     0%   100%   655.29kB 29.47%  net/http.serverHandler.ServeHTTP
+         0     0%   100%   528.17kB 23.75%  runtime.main
+         0     0%   100%   512.23kB 23.03%  runtime.malg
+         0     0%   100%   512.23kB 23.03%  runtime.newobject
+         0     0%   100%   512.23kB 23.03%  runtime.newproc.func1
+         0     0%   100%   512.23kB 23.03%  runtime.newproc1
+         0     0%   100%   512.23kB 23.03%  runtime.systemstack
